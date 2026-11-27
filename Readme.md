@@ -166,9 +166,6 @@ Recommended revision approach:
 - [Microsoft Security Documentation](https://learn.microsoft.com/security/)
 - [Microsoft Purview Documentation](https://learn.microsoft.com/purview/)
 
-### Detailed Study Notes
-
-[📄 SC-900 Final Master Notes](./SC-900-Final-Master-Notes.md)
 
 ---
 
