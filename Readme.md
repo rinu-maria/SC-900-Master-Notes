@@ -36,7 +36,7 @@ The SC-900 certification introduces the fundamentals of:
 - Compliance and governance
 - Data protection and risk management
 
-The purpose of this repository is to provide organized revision material, explanations, comparisons, and important exam concepts.
+This repository is intended to serve as a structured revision resource for learning and certification preparation.
 
 ---
 
@@ -110,7 +110,7 @@ Understanding Microsoft's compliance, privacy, and information protection capabi
 ### Topics Covered
 
 - Microsoft Purview
-- Microsoft Purview Data Loss Prevention (DLP)
+- Data Loss Prevention (DLP)
 - Information Protection
 - Sensitivity Labels
 - Data Lifecycle Management
@@ -128,7 +128,7 @@ Understanding Microsoft's compliance, privacy, and information protection capabi
 
 Quick-reference comparisons of similar Microsoft services and security concepts.
 
-Examples include:
+### Topics Covered
 
 - Authentication vs Authorization
 - PHS vs PTA vs Federation
@@ -143,8 +143,6 @@ Examples include:
 ---
 
 ## 6. Exam Preparation
-
-Use these notes alongside Microsoft's official learning materials.
 
 Recommended revision approach:
 
@@ -168,9 +166,9 @@ Recommended revision approach:
 - [Microsoft Security Documentation](https://learn.microsoft.com/security/)
 - [Microsoft Purview Documentation](https://learn.microsoft.com/purview/)
 
-### Main Study Notes
+### Detailed Study Notes
 
-📄 [SC-900 Final Master Notes](./SC-900-Final-Master-Notes.md)
+[📄 SC-900 Final Master Notes](./SC-900-Final-Master-Notes.md)
 
 ---
 
@@ -178,7 +176,7 @@ Recommended revision approach:
 
 These are personal study notes created for learning and certification preparation. They are not official Microsoft documentation or exam material.
 
-Microsoft product features, terminology, and certification objectives may change. Always refer to the official Microsoft Learn documentation for the latest information.
+Microsoft product features, terminology, and certification objectives may change. Refer to official Microsoft Learn documentation for the latest information.
 
 ---
 
