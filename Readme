@@ -1,0 +1,83 @@
+# SC-900 – Microsoft Security, Compliance and Identity Fundamentals
+
+A comprehensive collection of personal study notes covering Microsoft's Security, Compliance and Identity Fundamentals certification (SC-900).
+
+This repository is intended as a technical knowledge base for understanding Microsoft security technologies, identity management, threat protection, compliance and governance.
+
+## 📚 Topics Covered
+
+### 1. Security, Compliance and Identity Concepts
+- Shared Responsibility Model
+- Defense in Depth
+- Zero Trust Architecture
+- CIA Triad
+- Encryption, Hashing and Digital Signatures
+- Governance, Risk and Compliance
+- Authentication and Authorization
+- Common Security Threats and Attacks
+
+### 2. Microsoft Entra – Identity and Access Management
+- Microsoft Entra ID
+- Authentication and Multi-Factor Authentication (MFA)
+- Conditional Access
+- Single Sign-On (SSO)
+- Identity Protection
+- Privileged Identity Management (PIM)
+- Identity Governance
+- Hybrid Identity
+- External Identities and Managed Identities
+- Role-Based Access Control (RBAC)
+
+### 3. Microsoft Security Solutions
+- Microsoft Defender XDR
+- Microsoft Defender for Endpoint
+- Microsoft Defender for Office 365
+- Microsoft Defender for Identity
+- Microsoft Defender for Cloud Apps
+- Microsoft Defender for Cloud
+- Microsoft Sentinel
+- SIEM and SOAR
+- Azure Network Security
+- Vulnerability Management
+- Security Copilot
+
+### 4. Microsoft Compliance Solutions
+- Microsoft Purview
+- Microsoft Priva
+- Data Loss Prevention (DLP)
+- Information Protection and Sensitivity Labels
+- Data Lifecycle and Records Management
+- Insider Risk Management
+- Communication Compliance
+- eDiscovery
+- Audit and Compliance Manager
+- Service Trust Portal
+
+## 📖 What's Included
+
+- Detailed concept explanations
+- Comparison tables for similar Microsoft services
+- Important technical terminology
+- Exam-focused keywords and scenarios
+- Quick revision sheets
+- Mnemonics and memory techniques
+- Common exam pitfalls
+
+## 🎯 Purpose
+
+This repository documents my learning journey and provides a structured reference for Microsoft security and identity concepts.
+
+The notes are organised to make complex topics easier to understand, compare and revise.
+
+## 🔗 Official Learning Resources
+
+- [Microsoft SC-900 Certification](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)
+- [Microsoft Learn](https://learn.microsoft.com/)
+- [SC-900 Exam Study Guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-900)
+
+## ⚠️ Disclaimer
+
+These are personal, unofficial study notes created for educational and revision purposes. 
+Always refer to official Microsoft documentation for the latest product capabilities and certification requirements.
+
+---
